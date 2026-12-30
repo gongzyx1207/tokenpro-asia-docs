@@ -1,0 +1,17 @@
+{
+  "name": "tokenpro-asia-docs",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TokenPro Asia - Bilingual API Documentation",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4"
+  },
+  "overrides": {
+    "vite": "6.4.6"
+  }
+}
