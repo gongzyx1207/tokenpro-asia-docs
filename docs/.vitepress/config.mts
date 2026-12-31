@@ -78,7 +78,11 @@ export default defineConfig({
     i18nRouting: true,
 
     logo: '/tokenpro-logo.png',
-    logoLink: 'https://tokenpro.asia/',
+    
+    logoLink: {
+      link: 'https://tokenpro.asia/',
+      target: '_self'
+    },
 
     socialLinks: [
       { icon: 'github', link: 'https://github.com/gongzyx1207/tokenpro-asia-docs' }
