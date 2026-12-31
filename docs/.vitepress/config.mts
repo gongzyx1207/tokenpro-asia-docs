@@ -1,3 +1,4 @@
+
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
@@ -6,6 +7,10 @@ export default defineConfig({
   description: 'AI API Access Platform',
 
   cleanUrls: true,
+
+  head: [
+    ['link', { rel: 'icon', type: 'image/png', href: '/favicon.png' }]
+  ],
 
   locales: {
     root: {
@@ -71,6 +76,10 @@ export default defineConfig({
 
   themeConfig: {
     i18nRouting: true,
+
+    logo: '/tokenpro-logo.png',
+    logoLink: 'https://tokenpro.asia/',
+
     socialLinks: [
       { icon: 'github', link: 'https://github.com/gongzyx1207/tokenpro-asia-docs' }
     ]
